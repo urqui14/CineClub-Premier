@@ -1,0 +1,355 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #141414; /* Fondo oscuro cinematográfico */
+    color: #ffffff;
+}
+
+/* 1. MARQUESINA SUPERIOR */
+.marquee-container {
+    background: #e50914; /* Rojo estilo Netflix/Cine */
+    color: white;
+    padding: 8px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* 2. MENÚ HORIZONTAL MODIFICADO ÚNICAMENTE PARA ACOMODAR EL LOGO */
+.main-menu {
+    background-color: #000000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #e50914;
+    
+    /* ESTO SEPARA EL LOGO A LA IZQUIERDA Y EL MENU A LA DERECHA */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+/* Estilos nuevos para tu Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.nav-logo img {
+    height: 40px;
+    width: auto;
+}
+
+.nav-logo span {
+    color: #e50914;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Tu lista de navegación original intacta */
+.menu-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu-items > li {
+    position: relative; /* Base para posicionar el submenú */
+}
+
+.main-menu a {
+    color: #e5e5e5;
+    padding: 18px 25px;
+    display: block;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.menu-items > li > a:hover {
+    color: #ffffff;
+    background-color: #e50914;
+}
+
+/* --- LOGICA DEL SUBMENÚ DESPLEGABLE CON CURSOR (HOVER) INTACTA --- */
+.submenu {
+    display: none; /* OCULTO POR DEFECTO */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #181818;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.6);
+    padding: 0;
+    margin: 0;          
+    list-style: none;   
+    flex-direction: column;
+}
+
+/* Al pasar el cursor sobre el li, muestra el submenú */
+.menu-items li:hover .submenu {
+    display: flex;  
+}
+
+.submenu li {
+    width: 100%;
+}
+
+.submenu a {
+    padding: 12px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid #252525;
+}
+
+.submenu a:hover {
+    background-color: #2e2e2e;
+    color: #e50914;
+    padding-left: 25px; /* Efecto dinámico de desplazamiento */
+}
+
+/* --- CONTENIDO Y HOJAS DE ESTILO INTERNAS INTACTAS --- */
+.content {
+    max-width: 92%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #181818;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h2, h3 {
+    color: #e50914;
+}
+
+.card {
+    background-color: #222;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.price {
+    color: #ffc107;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Disposición Flex para Quiénes Somos */
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #e50914;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+    flex-shrink: 0;
+}
+
+/* Slider e Imágenes Originales */
+.slider-container, .video-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.slider-container img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #000000;
+    color: #808080;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+/* --- TUS SEPARADORES E ILUMINACIÓN ORIGINALES CORREGIDOS --- */
+.profile-section, .slider-container {
+    /* Mantiene la línea de abajo */
+    border-bottom: 1px solid rgba(229, 9, 20, 0.2); 
+    padding-bottom: 40px;
+    margin-bottom: 20px;
+}
+
+/* NUEVA REGLA: Añade la línea exacta arriba del carrusel */
+.slider-container {
+    border-top: 1px solid rgba(229, 9, 20, 0.2); /* Línea roja sutil superior */
+    padding-top: 40px;                            /* Espaciado para que no quede pegada al título */
+    overflow: hidden;
+    position: relative;
+}
+
+#slider-img {
+    transition: transform 0.6s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: #555555;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background-color: #e50914;
+    box-shadow: 0 0 8px #e50914;
+    transform: scale(1.2);
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 28px;
+    padding: 20px 15px;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s, scale 0.2s;
+    border-radius: 4px;
+}
+
+.slider-arrow:hover {
+    background: #e50914;
+    scale: 1.1;
+}
+
+.arrow-left { 
+    left: 15px; 
+}
+
+.arrow-right { 
+    right: 15px; 
+}
+
+/* --- NUEVA ESTRUCTURA DIVIDIDA AUTOPROPORCIONAL --- */
+.split-container {
+    display: flex;       
+    align-items: flex-start; /* ¡MAGIA! Fuerza a ambas columnas a medir exactamente la misma altura */
+    gap: 40px;           
+    margin-top: 25px;    
+}
+
+.split-text {
+    flex: 1.5;   
+    /* Mantiene su comportamiento normal dictando la altura según sus líneas de texto */
+}
+
+.split-image {
+    flex: 1;             
+    display: flex;        /* Alínea internamente la imagen */
+    align-items: center;  /* Si el texto es muy largo, centra el póster verticalmente */
+    justify-content: center;
+}
+
+.split-image img {
+    width: auto;         /* Se adapta de forma fluida al ancho de su columna */
+    max-width: 100%;
+    height: auto;        /* Permite al navegador recalcular la altura dinámicamente con el zoom */
+    max-height: 480px;   /* CONTROL DE ALTURA: Evita que el póster sea gigante si la imagen original es enorme */
+    object-fit: contain;   /* Mantiene las proporciones perfectas y recorta si es necesario */
+    border-radius: 6px;  
+    border: 2px solid #333; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Adaptación responsive básica */
+@media (max-width: 768px) {
+    .main-menu {
+        flex-direction: column;
+        padding: 15px;
+    }
+    .menu-items {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+/* --- CONFIGURACIÓN EXCLUSIVA PARA PÁGINAS DE CONTACTO (TELÉFONO / EMAIL) --- */
+.split-image.contacto-img {
+    justify-content: center; /* Centra la ilustración o icono */
+    align-items: center;
+}
+
+.split-image.contacto-img img {
+    width: auto;
+    height: auto;
+    /* CONTRALADOR DE TAMAÑO: Reducimos la escala para que sea un icono/imagen prudente */
+    max-height: 200px;       
+    max-width: 200px;        
+    
+    /* Personalización estética para contacto (opcional, puedes quitar el borde si no te gusta) */
+    border: 1px solid #444;  
+    background-color: #222;  /* Por si la imagen tiene fondo transparente */
+    padding: 10px;
+    border-radius: 12px;     /* Bordes más suaves estilo tarjeta de app */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* EFECTO HOVER PARA LOS BOTONES DE REDES */
+.red-boton:hover {
+    background: #252525 !important;    /* Se aclara un poquito el fondo negro */
+    border-color: #e50914 !important;  /* El borde se vuelve rojo marca Netflix */
+    transform: translateY(-2px);       /* Da un pequeño salto flotante hacia arriba */
+    cursor: pointer;
+}
+
+/* --- CONTROL DEL LOGO PERSONALIZADO EN EL MENÚ --- */
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    height: 100%; /* Se acopla a la altura de la barra */
+}
+
+.logo-img {
+    height: 40px;        /* ¡EL FRENO! Controla la altura fija para que no deforme el menú */
+    width: auto;         /* ¡CLAVE! El ancho se calcula solo según tu diseño horizontal */
+    max-width: 180px;    /* Límite de ancho para que no se coma los botones del menú */
+    object-fit: contain; /* Evita que el logo se aplaste o se estire */
+    transition: transform 0.2s ease;
+}
+
+/* Efecto opcional: un sutil toque al pasar el mouse */
+.logo-link:hover .logo-img {
+    transform: scale(1.03); /* Se agranda un milímetro de forma elegante */
+}

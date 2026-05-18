@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CineClub Premier | Quiénes Somos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="marquee-container">
+        <marquee behavior="scroll" direction="left">
+            CARNET: 0901-26-12753 | ALUMNO: DIEGO ALEJANDRO URQUIZÚ CASTILLO | CURSO: INTRODUCCIÓN A LOS SISTEMAS DE CÓMPUTO
+        </marquee>
+    </div>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Quiénes Somos</a></li>
+            <li><a href="acerca.html">Acerca De</a>
+                <ul class="submenu">
+                    <li><a href="acerca.html#mision">Misión</a></li>
+                    <li><a href="acerca.html#vision">Visión</a></li>
+                </ul>
+            </li>
+            <li><a href="productos.html">Productos</a>
+                <ul class="submenu">
+                    <li><a href="productos.html">Ver Catálogo</a></li>
+                </ul>
+            </li>
+            <li><a href="proveedores.html">Proveedores</a>
+                <ul class="submenu">
+                    <li><a href="proveedores.html">Distribuidores</a></li>
+                </ul>
+            </li>
+            <li><a href="clientes.html">Clientes</a>
+                <ul class="submenu">
+                    <li><a href="clientes.html">Comunidad</a></li>
+                </ul>
+            </li>
+            <li><a href="contacto.html">Contáctenos</a>
+                <ul class="submenu">
+                    <li><a href="contacto.html#info">Ubicación y Datos</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <audio id="bgMusic" autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <main class="content">
+        <h2>Quiénes Somos</h2>
+        <div class="profile-section">
+            <img src="tu-foto.jpg" alt="Foto de Diego Urquizú" class="profile-img" onerror="this.src='https://via.placeholder.com/150?text=Tu+Foto+Aquí'">
+            <div>
+                <h3>Diego Alejandro Urquizú Castillo</h3>
+                <p>Bienvenido a <strong>CineClub Premier</strong>. Soy el fundador y desarrollador de esta plataforma digital diseñada para los amantes del séptimo arte. Nos dedicamos a la renta y distribución de los mejores títulos cinematográficos, desde clásicos de culto hasta los estrenos más recientes de Hollywood.</p>
+            </div>
+        </div>
+
+        <section class="slider-container">
+            <h3>Próximos Estrenos en Renta</h3>
+            <img src="" id="slider-img" alt="Rotación de Películas">
+        </section>
+
+        <section class="video-container">
+            <h3>Tráiler Destacado del Mes (30-45 seg)</h3>
+            <video width="640" height="360" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Tu navegador no soporta videos.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>"Conoceréis la verdad y la verdad os hará libres"</strong> - Universidad Mariano Gálvez de Guatemala</p>
+        <div class="footer-socials">
+            <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">TikTok</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
